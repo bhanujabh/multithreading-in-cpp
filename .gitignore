@@ -1,0 +1,11 @@
+# executables
+main
+basic-app
+a.out
+
+# macOS debug files
+*.dSYM/
+
+# macOS system files
+.DS_Store
+
